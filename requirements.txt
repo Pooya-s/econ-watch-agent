@@ -1,0 +1,7 @@
+# Top-level dependencies, pinned (checked together with `pip check` on 2026-12-04).
+# mcp is held at 1.x because langchain-mcp-adapters 0.3.2 requires mcp<2.0.0.
+mcp==1.30.0
+langgraph==1.2.25
+langchain-mcp-adapters==0.3.2
+langchain-google-genai==4.5.4
+python-dotenv==1.2.4

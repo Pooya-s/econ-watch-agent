@@ -1,0 +1,8 @@
+# secrets: the real key lives only in .env (local) and in GitHub Actions secrets
+.env
+# local Python environment and bytecode
+.venv/
+__pycache__/
+*.pyc
+# HTTP response cache (refetched on each run; eval fixtures are committed separately)
+.cache/
